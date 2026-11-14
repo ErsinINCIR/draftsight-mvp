@@ -1,0 +1,66 @@
+﻿# Python virtual environment
+.venv/
+venv/
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Visual Studio Code local settings
+.vscode/
+*.code-workspace
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# SQLite databases and sidecar files
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*.db-journal
+data/*.sqlite-journal
+data/*.sqlite3-journal
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/*.sqlite3-wal
+data/*.sqlite3-shm
+
+# DraftSight source, working and output files
+dwg/source/*
+dwg/working/*
+dwg/output/*
+*.dwg
+*.dwl
+*.dwl2
+*.bak
+*.sv$
+
+# Preserve empty DWG directories later
+!dwg/source/.gitkeep
+!dwg/working/.gitkeep
+!dwg/output/.gitkeep
+
+# Logs
+logs/*
+*.log
+!logs/.gitkeep
+
+# Temporary and Windows files
+tmp/
+temp/
+*.tmp
+~$*
+Thumbs.db
+Desktop.ini
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
